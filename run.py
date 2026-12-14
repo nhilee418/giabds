@@ -6,9 +6,9 @@ import time
 # ===============================
 # Cấu hình Crawler (Crawler parameters)
 # ===============================
-SPIDER_NAME = "bds_spider"
+SPIDER_NAME = "bds68_spider"
 MIN_PAGE = 1
-MAX_PAGE = 1
+MAX_PAGE = 5
 JUMP_TO_PAGE = 1
 
 # ===============================

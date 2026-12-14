@@ -1,0 +1,17 @@
+# Môi trường ảo (Virtual environments)
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+crawled_data/
+crawled_data_68/
+docker-compose.yml
+
+EDA/__pycache__
+EDA/output
